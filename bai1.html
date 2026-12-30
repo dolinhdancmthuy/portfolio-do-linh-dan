@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 1: Quản lý tệp và thư mục | Portfolio Đỗ Linh Đan</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F5C54'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23FFFFFF'%3EL%C4%90%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">LD</span>
+        <span>Đỗ Linh Đan<span class="brand-sub">71 Khoa học &amp; CNTP</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">☰ Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Điều hướng chính">
+        <a class="nav-link" href="./index.html">Giới thiệu</a>
+        <a class="nav-link" href="./du-an.html">Dự án</a>
+        <div class="nav-lessons" aria-label="Các bài thực hành">
+          <a class="nav-link" href="./bai1.html">Bài 1</a>
+          <a class="nav-link" href="./bai2.html">Bài 2</a>
+          <a class="nav-link" href="./bai3.html">Bài 3</a>
+          <a class="nav-link" href="./bai4.html">Bài 4</a>
+          <a class="nav-link" href="./bai5.html">Bài 5</a>
+          <a class="nav-link" href="./bai6.html">Bài 6</a>
+        </div>
+        <a class="nav-link" href="./tong-ket.html">Tổng kết</a>
+        <a class="nav-link nav-pdf" href="./Portfolio.pdf" target="_blank" rel="noopener">PDF ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Đường dẫn">
+          <a href="./index.html">Giới thiệu</a> <span>/</span> <a href="./du-an.html">Dự án</a> <span>/</span> <span>Bài 1</span>
+        </nav>
+        <h1>Bài 1 – Máy tính và các thiết bị ngoại vi: Quản lý tệp và thư mục</h1>
+        <p class="subtitle">Bài tập 1, mục 1.4: Thao tác cơ bản với tệp tin và thư mục, mở rộng thành cấu trúc lưu trữ học tập cho sinh viên ngành Khoa học và Công nghệ thực phẩm.</p>
+        <div class="banner-meta">
+          <span>Ngày thực hành: 18/10/2026</span>
+          <span>Công cụ: Windows File Explorer</span>
+          <span>13 ảnh minh chứng &amp; cây thư mục mẫu</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container article-layout">
+      <aside class="toc" aria-label="Mục lục bài 1">
+        <p class="toc-title">Nội dung</p>
+        <ul>
+          <li><a href="#muc-tieu">1. Mục tiêu</a></li>
+          <li><a href="#qua-trinh">2. Quá trình thực hiện</a></li>
+          <li><a href="#san-pham">3. Sản phẩm &amp; Minh chứng</a></li>
+          <li><a href="#phan-tich">4. Phân tích chuyên sâu</a></li>
+          <li><a href="#bai-hoc">5. Bài học rút ra</a></li>
+        </ul>
+      </aside>
+
+      <article class="article-body">
+        <section class="content-section" id="muc-tieu">
+          <h2>1. Mục tiêu</h2>
+          <ul>
+            <li>Nắm vững các thao tác quản lý tệp và thư mục cơ bản trên Windows File Explorer: mở ổ đĩa dữ liệu riêng, tạo thư mục, tạo và đổi tên tệp, tạo thư mục con, sao chép (Copy), di chuyển (Cut), xóa vào Recycle Bin, xóa vĩnh viễn (<code>Shift + Delete</code>) và khôi phục (Restore).</li>
+            <li>Tự xây dựng một <strong>cấu trúc thư mục học tập rõ ràng</strong> để dùng thật trong suốt các học kỳ ngành Khoa học và Công nghệ thực phẩm.</li>
+            <li>Thống nhất <strong>quy tắc đặt tên tệp dễ tìm, dễ sắp xếp theo thời gian</strong> và hiểu cách sao lưu dữ liệu an toàn theo nguyên tắc 3-2-1.</li>
+          </ul>
+        </section>
+
+        <section class="content-section" id="qua-trinh">
+          <h2>2. Quá trình thực hiện</h2>
+          <p>Em thực hiện trực tiếp 12 bước trên ổ đĩa dữ liệu <code>D:\</code> (tránh để tệp học tập lẫn với ổ hệ thống <code>C:\</code>) và chụp lại từng thao tác:</p>
+          <ol>
+            <li><strong>Tạo thư mục làm việc:</strong> Mở File Explorer (<code>Win + E</code>), vào ổ <code>D:\</code> và tạo thư mục <code>ThucHanh_DoLinhDan</code>.</li>
+            <li><strong>Tạo và đổi tên tệp:</strong> Tạo tệp văn bản <code>GhiChu.txt</code>, sau đó đổi tên thành <code>GhiChuQuanTrong.txt</code> để thể hiện rõ nội dung.</li>
+            <li><strong>Phân nhánh thư mục con:</strong> Tạo thư mục con <code>TaiLieu</code> bên trong <code>ThucHanh_DoLinhDan</code> để tách riêng phần tài liệu.</li>
+            <li><strong>Phân biệt Copy và Cut:</strong> Sao chép (<code>Ctrl + C</code>, <code>Ctrl + V</code>) tệp <code>GhiChuQuanTrong.txt</code> sang <code>TaiLieu</code> để giữ lại bản gốc ở ngoài. Tiếp theo tạo tệp <code>DiChuyen.txt</code> và dùng lệnh Cut (<code>Ctrl + X</code>, <code>Ctrl + V</code>) để chuyển hẳn vào <code>TaiLieu</code>.</li>
+            <li><strong>Xóa và khôi phục tệp:</strong> Xóa thông thường (Delete) tệp <code>GhiChuQuanTrong.txt</code> trong <code>TaiLieu</code> để đưa vào Recycle Bin. Với <code>DiChuyen.txt</code>, em nhấn <code>Shift + Delete</code> để xóa vĩnh viễn không qua Thùng rác. Cuối cùng em mở Recycle Bin và bấm <strong>Restore</strong> để đưa <code>GhiChuQuanTrong.txt</code> quay về đúng thư mục ban đầu.</li>
+          </ol>
+        </section>
+
+        <section class="content-section" id="san-pham">
+          <h2>3. Sản phẩm &amp; Minh chứng</h2>
+
+          <h3>3.1. Chuỗi ảnh thực hành File Explorer</h3>
+          <p style="font-size:0.9rem; color:var(--text-muted);">Thầy/cô có thể bấm vào từng ảnh để phóng to xem rõ hơn.</p>
+
+          <div class="gallery">
+            <figure class="evidence span-full">
+              <div class="img-frame">
+                <img src="./minh_chung/bai1/01_mo_file_explorer.png" alt="Biểu tượng File Explorer trên thanh tác vụ Windows">
+              </div>
+              <figcaption><strong>Bước 1:</strong> Mở File Explorer từ biểu tượng thư mục trên thanh tác vụ Windows.</figcaption>
+            </figure>
+
+            <figure class="evidence span-full">
+              <div class="img-frame">
+                <img src="./minh_chung/bai1/02_thu_muc_thuchanh.png" alt="Thư mục ThucHanh_DoLinhDan tạo lúc 18/10/2026 8:18 PM">
+              </div>
+              <figcaption><strong>Bước 2–3:</strong> Thư mục thực hành <code>ThucHanh_DoLinhDan</code> được tạo trên ổ <code>D:\</code>.</figcaption>
+            </figure>
+
+            <figure class="evidence">
+              <div class="img-frame">
+                <img src="./minh_chung/bai1/03_vao_thu_muc.png" alt="Bên trong thư mục trống ThucHanh_DoLinhDan">
+              </div>
+              <figcaption><strong>Bước 4:</strong> Mở vào thư mục trống <code>D:\ThucHanh_DoLinhDan</code>.</figcaption>
+            </figure>
+
+            <figure class="evidence">
+              <div class="img-frame">
+                <img src="./minh_chung/bai1/04_tao_ghichu.png" alt="Tạo tệp văn bản GhiChu.txt">
+              </div>
+              <figcaption><strong>Bước 5:</strong> Tạo tệp văn bản mới <code>GhiChu.txt</code>.</figcaption>
+            </figure>
+
+            <figure class="evidence">
+              <div class="img-frame">
+                <img src="./minh_chung/bai1/05_doi_ten_ghichuquantrong.png" alt="Đổi tên tệp thành GhiChuQuanTrong.txt">
+              </div>
+              <figcaption><strong>Bước 6:</strong> Đổi tên tệp thành <code>GhiChuQuanTrong.txt</code>.</figcaption>
+            </figure>
+
+            <figure class="evidence">
+              <div class="img-frame">
+                <img src="./minh_chung/bai1/06_tao_thumuc_tailieu.png" alt="Tạo thư mục con TaiLieu">
+              </div>
+              <figcaption><strong>Bước 7:</strong> Tạo thư mục con <code>TaiLieu</code> để phân loại tệp.</figcaption>
+            </figure>
+
+            <figure class="evidence">
+              <div class="img-frame">
+                <img src="./minh_chung/bai1/07_copy_vao_tailieu.png" alt="Sao chép GhiChuQuanTrong.txt vào thư mục TaiLieu">
+              </div>
+              <figcaption><strong>Bước 8:</strong> Bản sao của <code>GhiChuQuanTrong.txt</code> trong thư mục <code>TaiLieu</code> sau khi Copy &amp; Paste.</figcaption>
+            </figure>
+
+            <figure class="evidence">
+              <div class="img-frame">
+                <img src="./minh_chung/bai1/08_cut_dichuyen.png" alt="Menu chuột phải chọn Cut tệp DiChuyen.txt">
+              </div>
+              <figcaption><strong>Bước 9a:</strong> Tạo <code>DiChuyen.txt</code> và chọn lệnh <strong>Cut</strong> để di chuyển.</figcaption>
+            </figure>
+
+            <figure class="evidence">
+              <div class="img-frame">
+                <img src="./minh_chung/bai1/09_paste_vao_tailieu.png" alt="Hai tệp DiChuyen.txt và GhiChuQuanTrong.txt trong TaiLieu">
+              </div>
+              <figcaption><strong>Bước 9b:</strong> Sau khi Paste, thư mục <code>TaiLieu</code> có cả hai tệp còn thư mục ngoài không còn <code>DiChuyen.txt</code>.</figcaption>
+            </figure>
+
+            <figure class="evidence">
+              <div class="img-frame">
+                <img src="./minh_chung/bai1/10_delete_ghichuquantrong.png" alt="Chọn Delete xóa GhiChuQuanTrong.txt vào Recycle Bin">
+              </div>
+              <figcaption><strong>Bước 10:</strong> Chọn <strong>Delete</strong> tệp <code>GhiChuQuanTrong.txt</code> để chuyển vào Recycle Bin.</figcaption>
+            </figure>
+
+            <figure class="evidence">
+              <div class="img-frame">
+                <img src="./minh_chung/bai1/11_shift_delete_dialog.png" alt="Hộp thoại cảnh báo xóa vĩnh viễn tệp DiChuyen.txt">
+              </div>
+              <figcaption><strong>Bước 11:</strong> Hộp thoại xác nhận khi dùng <code>Shift + Delete</code> xóa vĩnh viễn <code>DiChuyen.txt</code>.</figcaption>
+            </figure>
+
+            <figure class="evidence">
+              <div class="img-frame">
+                <img src="./minh_chung/bai1/12_restore_recycle_bin.png" alt="Chọn Restore tệp GhiChuQuanTrong.txt trong Recycle Bin">
+              </div>
+              <figcaption><strong>Bước 12a:</strong> Nhấp chuột phải vào <code>GhiChuQuanTrong.txt</code> trong Recycle Bin và chọn <strong>Restore</strong>.</figcaption>
+            </figure>
+
+            <figure class="evidence span-full">
+              <div class="img-frame">
+                <img src="./minh_chung/bai1/13_sau_khoi_phuc.png" alt="Tệp GhiChuQuanTrong.txt đã quay trở lại thư mục TaiLieu">
+              </div>
+              <figcaption><strong>Bước 12b:</strong> Tệp <code>GhiChuQuanTrong.txt</code> quay lại đúng vị trí cũ <code>D:\ThucHanh_DoLinhDan\TaiLieu</code>.</figcaption>
+            </figure>
+          </div>
+
+          <h3>3.2. Sơ đồ cây thư mục học tập tương tác (ngành Khoa học &amp; CNTP)</h3>
+          <p>Dưới đây là cấu trúc thư mục em áp dụng cho các môn học ở Học kỳ 1. Thầy/cô có thể bấm vào từng nhánh để đóng mở và xem chú thích ở khung bên phải.</p>
+
+          <div class="tree-layout">
+            <div class="tree-panel">
+              <div class="tree-toolbar">
+                <span>bai1_cau_truc_hoc_tap/</span>
+                <div class="tree-actions">
+                  <button class="tree-btn" type="button" id="tree-expand-all">Mở tất cả</button>
+                  <button class="tree-btn" type="button" id="tree-collapse-all">Thu gọn</button>
+                </div>
+              </div>
+              <ul class="folder-tree" role="tree" aria-label="Cấu trúc thư mục học tập mẫu">
+                <li class="tree-folder" role="treeitem">
+                  <button class="tree-node is-selected" type="button" aria-expanded="true"
+                    data-path="bai1_cau_truc_hoc_tap/"
+                    data-kind="Thư mục gốc"
+                    data-desc="Kho lưu trữ học tập chung cho ngành Khoa học và Công nghệ thực phẩm, đặt trên ổ đĩa D:\ và đồng bộ lên Google Drive."
+                    data-example="Gồm tệp README hướng dẫn đặt tên và thư mục từng học kỳ.">
+                    <span class="tree-caret">▼</span><span class="tree-icon">DIR</span>bai1_cau_truc_hoc_tap/
+                  </button>
+                  <ul role="group">
+                    <li role="treeitem">
+                      <button class="tree-node" type="button"
+                        data-path="README_QuyTacDatTen.txt"
+                        data-kind="Tệp hướng dẫn"
+                        data-desc="Ghi chú ngắn gọn về công thức đặt tên tệp, ý nghĩa 5 thư mục con và nguyên tắc sao lưu 3-2-1 để áp dụng thống nhất."
+                        data-example="YYYYMMDD_MaMon_MSSV_NoiDung_vX.Y_TrangThai.ext">
+                        <span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon file">TXT</span>README_QuyTacDatTen.txt
+                      </button>
+                    </li>
+                    <li class="tree-folder" role="treeitem">
+                      <button class="tree-node" type="button" aria-expanded="true"
+                        data-path="HK1_2026-2027/"
+                        data-kind="Cấp học kỳ"
+                        data-desc="Gom toàn bộ học phần của Học kỳ 1 năm học 2026–2027. Hết kỳ có thể lưu trữ gọn nguyên thư mục mà không lẫn sang kỳ mới."
+                        data-example="HK1_2026-2027, HK2_2026-2027...">
+                        <span class="tree-caret">▼</span><span class="tree-icon">DIR</span>HK1_2026-2027/
+                      </button>
+                      <ul role="group">
+                        <li class="tree-folder" role="treeitem">
+                          <button class="tree-node" type="button" aria-expanded="true"
+                            data-path="HK1_2026-2027/VNU1001_NhapMonCNS_AI/"
+                            data-kind="Học phần"
+                            data-desc="Lưu tài liệu, 6 bài thực hành và dự án Portfolio của môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo."
+                            data-example="Đặt mã môn ở đầu để danh sách luôn ổn định.">
+                            <span class="tree-caret">▼</span><span class="tree-icon">DIR</span>VNU1001_NhapMonCNS_AI/
+                          </button>
+                          <ul role="group">
+                            <li><button class="tree-node" type="button" data-path=".../VNU1001/01_GiaoTrinh/" data-kind="Phân mục 01" data-desc="Slide bài giảng, đề cương học phần và rubric chấm điểm." data-example="20260910_VNU1001_DeCuongMonHoc_v1.0_Final.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>01_GiaoTrinh/</button></li>
+                            <li><button class="tree-node" type="button" data-path=".../VNU1001/02_BaiTap/" data-kind="Phân mục 02" data-desc="Bài tập cá nhân theo tuần như Bài 1 và báo cáo Chitosan ở Bài 2." data-example="20261025_VNU1001_26002342_Bai2_BaoCaoChitosan_v1.0_Submitted.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>02_BaiTap/</button></li>
+                            <li><button class="tree-node" type="button" data-path=".../VNU1001/03_ThucHanh/" data-kind="Phân mục 03" data-desc="Ảnh minh chứng, nhật ký thử nghiệm câu lệnh và bảng số liệu." data-example="20261109_VNU1001_26002342_Bai3_PromptThanhTrung_v1.0_Final.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>03_ThucHanh/</button></li>
+                            <li><button class="tree-node" type="button" data-path=".../VNU1001/04_DuAn/" data-kind="Phân mục 04" data-desc="Bản nháp Portfolio và các tệp cộng tác nhóm." data-example="20261230_VNU1001_26002342_PortfolioSo_v1.0_Final.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>04_DuAn/</button></li>
+                            <li><button class="tree-node" type="button" data-path=".../VNU1001/05_NopBai/" data-kind="Phân mục 05" data-desc="Chỉ để bản cuối cùng đã kiểm tra kỹ trước khi nộp cho giảng viên." data-example="20261230_VNU1001_26002342_Portfolio_v1.0_Submitted.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>05_NopBai/</button></li>
+                          </ul>
+                        </li>
+
+                        <li class="tree-folder is-collapsed" role="treeitem">
+                          <button class="tree-node" type="button" aria-expanded="false"
+                            data-path="HK1_2026-2027/FST101_HoaHocThucPham/"
+                            data-kind="Học phần chuyên ngành"
+                            data-desc="Dùng cùng 5 phân mục cho môn Hóa học thực phẩm, tiện lưu riêng số liệu đo và báo cáo phòng thí nghiệm."
+                            data-example="20261020_FST101_26002342_Lab01_DoPHSuaTuoi_v1.1_Review.txt">
+                            <span class="tree-caret">▼</span><span class="tree-icon">DIR</span>FST101_HoaHocThucPham/
+                          </button>
+                          <ul role="group">
+                            <li><button class="tree-node" type="button" data-path=".../FST101/01_GiaoTrinh/" data-kind="Phân mục 01" data-desc="Slide chương nước, protein, lipid, carbohydrate." data-example="20260912_FST101_Chuong01_NuocVaHoatDoNuoc_v1.0_Final.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>01_GiaoTrinh/</button></li>
+                            <li><button class="tree-node" type="button" data-path=".../FST101/02_BaiTap/" data-kind="Phân mục 02" data-desc="Bài tập lý thuyết và tính toán dinh dưỡng." data-example="20261005_FST101_26002342_BaiTapProtein_v1.0_Final.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>02_BaiTap/</button></li>
+                            <li><button class="tree-node" type="button" data-path=".../FST101/03_ThucHanh/" data-kind="Phân mục 03" data-desc="Dữ liệu đo pH sữa tươi và báo cáo thí nghiệm." data-example="20261020_FST101_26002342_Lab01_DoPHSuaTuoi_v1.1_Review.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>03_ThucHanh/</button></li>
+                            <li><button class="tree-node" type="button" data-path=".../FST101/04_DuAn/" data-kind="Phân mục 04" data-desc="Tiểu luận nhóm về màng phủ bảo quản thực phẩm." data-example="20261118_FST101_Nhom04_BaoQuanBangChitosan_v0.3_Draft.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>04_DuAn/</button></li>
+                            <li><button class="tree-node" type="button" data-path=".../FST101/05_NopBai/" data-kind="Phân mục 05" data-desc="Bản cuối cùng đã nộp." data-example="20261201_FST101_26002342_BaoCaoTongHop_v1.0_Submitted.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>05_NopBai/</button></li>
+                          </ul>
+                        </li>
+
+                        <li class="tree-folder is-collapsed" role="treeitem">
+                          <button class="tree-node" type="button" aria-expanded="false"
+                            data-path="HK1_2026-2027/FST102_ViSinhVatThucPham/"
+                            data-kind="Học phần chuyên ngành"
+                            data-desc="Lưu tài liệu vi sinh vật thực phẩm, kỹ thuật thanh trùng và tiệt trùng cùng báo cáo nuôi cấy."
+                            data-example="20261012_FST102_26002342_PhanBietThanhTrungTietTrung_v1.0_Final.txt">
+                            <span class="tree-caret">▼</span><span class="tree-icon">DIR</span>FST102_ViSinhVatThucPham/
+                          </button>
+                          <ul role="group">
+                            <li><button class="tree-node" type="button" data-path=".../FST102/01_GiaoTrinh/" data-kind="Phân mục 01" data-desc="Tài liệu FAO/WHO, Codex và slide xử lý nhiệt." data-example="20260915_FST102_KyThuatThanhTrung_v1.0_Final.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>01_GiaoTrinh/</button></li>
+                            <li><button class="tree-node" type="button" data-path=".../FST102/02_BaiTap/" data-kind="Phân mục 02" data-desc="Bài tổng hợp so sánh thanh trùng và tiệt trùng." data-example="20261012_FST102_26002342_PhanBietThanhTrungTietTrung_v1.0_Final.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>02_BaiTap/</button></li>
+                            <li><button class="tree-node" type="button" data-path=".../FST102/03_ThucHanh/" data-kind="Phân mục 03" data-desc="Ảnh quan sát và bảng đếm khuẩn lạc theo ngày." data-example="20261028_FST102_26002342_Lab02_NuoiCayViSinhVat_v1.0_Final.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>03_ThucHanh/</button></li>
+                            <li><button class="tree-node" type="button" data-path=".../FST102/04_DuAn/" data-kind="Phân mục 04" data-desc="Bản nháp chuyên đề an toàn sữa thanh trùng." data-example="20261125_FST102_Nhom02_AnToanSuaThanhTrung_v0.2_Draft.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>04_DuAn/</button></li>
+                            <li><button class="tree-node" type="button" data-path=".../FST102/05_NopBai/" data-kind="Phân mục 05" data-desc="Báo cáo hoàn chỉnh đã nộp chấm điểm." data-example="20261210_FST102_26002342_BaoCaoViSinh_v1.0_Submitted.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>05_NopBai/</button></li>
+                          </ul>
+                        </li>
+
+                        <li class="tree-folder is-collapsed" role="treeitem">
+                          <button class="tree-node" type="button" aria-expanded="false"
+                            data-path="HK1_2026-2027/LAW101_PhapLuatDaiCuong/"
+                            data-kind="Học phần đại cương"
+                            data-desc="Thư mục bài tập môn Pháp luật đại cương, gắn trực tiếp với dự án của Nhóm 39 ở Bài 4."
+                            data-example="20261115_LAW101_Nhom39_BaoCaoPhapLuat_v2.0_Submitted.txt">
+                            <span class="tree-caret">▼</span><span class="tree-icon">DIR</span>LAW101_PhapLuatDaiCuong/
+                          </button>
+                          <ul role="group">
+                            <li><button class="tree-node" type="button" data-path=".../LAW101/01_GiaoTrinh/" data-kind="Phân mục 01" data-desc="Đề cương và văn bản luật tham khảo." data-example="20260918_LAW101_DeCuongVaVanBanLuat_v1.0_Final.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>01_GiaoTrinh/</button></li>
+                            <li><button class="tree-node" type="button" data-path=".../LAW101/02_BaiTap/" data-kind="Phân mục 02" data-desc="Bài phân tích tình huống pháp lý cá nhân." data-example="20261010_LAW101_26002342_TinhHuongPhapLy_v1.0_Final.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>02_BaiTap/</button></li>
+                            <li><button class="tree-node" type="button" data-path=".../LAW101/03_ThucHanh/" data-kind="Phân mục 03" data-desc="Ghi chú họp nhóm và biên bản thảo luận." data-example="20261101_LAW101_26002342_GhiChuThaoLuan_v1.0_Final.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>03_ThucHanh/</button></li>
+                            <li><button class="tree-node" type="button" data-path=".../LAW101/04_DuAn/" data-kind="Phân mục 04" data-desc="Bản báo cáo đang sửa giữa 4 thành viên Nhóm 39." data-example="20261114_LAW101_Nhom39_BaoCaoPhapLuat_v1.2_Review.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>04_DuAn/</button></li>
+                            <li><button class="tree-node" type="button" data-path=".../LAW101/05_NopBai/" data-kind="Phân mục 05" data-desc="Phiên bản cuối cùng nộp giảng viên." data-example="20261115_LAW101_Nhom39_BaoCaoPhapLuat_v2.0_Submitted.txt"><span class="tree-caret" style="visibility:hidden;">•</span><span class="tree-icon">DIR</span>05_NopBai/</button></li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+
+            <div class="tree-info" aria-live="polite">
+              <div class="tree-info-kind" id="tree-info-type">Thư mục gốc</div>
+              <h4 id="tree-info-name">bai1_cau_truc_hoc_tap/</h4>
+              <p id="tree-info-desc">Kho lưu trữ học tập chung cho ngành Khoa học và Công nghệ thực phẩm, đặt trên ổ đĩa D:\ và đồng bộ lên Google Drive.</p>
+              <div class="query-box" id="tree-info-example" style="font-size:0.76rem; margin-top:0.5rem;">Gồm tệp README hướng dẫn đặt tên và thư mục từng học kỳ.</div>
+            </div>
+          </div>
+
+          <h3>3.3. Quy tắc đặt tên tệp nhất quán</h3>
+          <div class="formula-bar" aria-label="Công thức đặt tên tệp">
+            <div class="formula-part">YYYYMMDD<small>Ngày sửa</small></div><span class="formula-sep">_</span>
+            <div class="formula-part">MaMon<small>Học phần</small></div><span class="formula-sep">_</span>
+            <div class="formula-part">MSSV<small>Tác giả / Nhóm</small></div><span class="formula-sep">_</span>
+            <div class="formula-part">NoiDung<small>Không dấu</small></div><span class="formula-sep">_</span>
+            <div class="formula-part">vX.Y<small>Phiên bản</small></div><span class="formula-sep">_</span>
+            <div class="formula-part">TrangThai<small>Tình trạng</small></div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Trường hợp thực tế</th>
+                  <th>Cách đặt cũ (dễ nhầm)</th>
+                  <th>Cách đặt mới theo quy tắc</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Báo cáo Chitosan (Bài 2)</td>
+                  <td><code>bao cao chitosan final final2.docx</code></td>
+                  <td><code>20261025_VNU1001_26002342_BaoCaoChitosan_v1.0_Submitted.docx</code></td>
+                </tr>
+                <tr>
+                  <td>Số liệu thí nghiệm Hóa thực phẩm</td>
+                  <td><code>lab1 moi nhat.xlsx</code></td>
+                  <td><code>20261020_FST101_26002342_Lab01_DoPHSuaTuoi_v1.1_Review.xlsx</code></td>
+                </tr>
+                <tr>
+                  <td>Bài nhóm Pháp luật đại cương</td>
+                  <td><code>BAO CAO VNU1001 (sua).docx</code></td>
+                  <td><code>20261114_LAW101_Nhom39_BaoCaoPhapLuat_v1.2_Review.docx</code></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="content-section" id="phan-tich">
+          <h2>4. Phân tích chuyên sâu: Tư duy tổ chức dữ liệu</h2>
+          <div class="grid-3">
+            <div class="note-item primary">
+              <h3>1. Tìm lại tệp nhanh hơn</h3>
+              <p>Đặt ngày theo dạng <code>YYYYMMDD</code> giúp máy tính tự xếp đúng thứ tự thời gian (tránh lỗi ngày 10/10 nằm trước ngày 2/10). Đánh số <code>01_</code> đến <code>05_</code> và chỉ chia 3 đến 4 cấp thư mục giúp em mở đúng bài cần tìm trong vài giây.</p>
+            </div>
+            <div class="note-item accent">
+              <h3>2. Quản lý phiên bản rõ ràng</h3>
+              <p>Dùng số phiên bản (<code>v0.x</code> cho bản nháp, <code>v1.0</code> cho bản hoàn chỉnh, <code>v1.1</code> khi sửa sau góp ý) kèm trạng thái (<code>Draft</code>, <code>Review</code>, <code>Final</code>, <code>Submitted</code>) giúp tránh nhầm kiểu <em>“bản cuối chốt lại.docx”</em> khi nộp bài hoặc làm nhóm.</p>
+            </div>
+            <div class="note-item primary">
+              <h3>3. Sao lưu theo nguyên tắc 3-2-1</h3>
+              <p>Giữ <strong>3</strong> bản sao dữ liệu quan trọng trên <strong>2</strong> thiết bị khác nhau (như ổ cứng laptop và USB hoặc ổ rời), trong đó có ít nhất <strong>1</strong> bản lưu trực tuyến (Google Drive hoặc OneDrive). Nhỡ xóa nhầm hay hỏng máy thì số liệu học tập vẫn an toàn.</p>
+            </div>
+          </div>
+          <div class="callout" style="margin-top:1.1rem;">
+            <strong>Vì sao nên viết tên tệp không dấu và dùng gạch dưới <code>_</code>?</strong> Khi gửi tệp lên hệ thống học tập hoặc mở trên máy tính dùng hệ điều hành khác, dấu tiếng Việt và khoảng trắng đôi khi gây lỗi hiển thị đường dẫn. Viết liền không dấu giúp tệp mở ổn định ở mọi nơi.
+          </div>
+        </section>
+
+        <section class="content-section" id="bai-hoc">
+          <h2>5. Bài học rút ra</h2>
+          <ul>
+            <li>Quản lý tệp gọn gàng không phải việc nhỏ, mà là thói quen giúp em học nhẹ đầu hơn và chuẩn bị sẵn nền tảng lưu trữ hồ sơ cẩn thận cho các môn thí nghiệm và công việc quản lý chất lượng thực phẩm (ISO, HACCP) sau này.</li>
+            <li>Phím tắt <code>Shift + Delete</code> rất nhanh nhưng dễ làm mất hẳn tài liệu chưa sao lưu, nên em luôn nhìn kỹ tên tệp và đường dẫn trước khi bấm xác nhận.</li>
+            <li>Đặt đúng tên tệp ngay từ lúc lưu lần đầu đỡ tốn công hơn rất nhiều so với việc ngồi dọn lại cả trăm tệp vào cuối kỳ.</li>
+          </ul>
+        </section>
+
+        <nav class="pager" aria-label="Điều hướng bài học">
+          <a href="./du-an.html">
+            <span class="pager-dir">← Quay lại</span>
+            <span class="pager-title">Trang Dự án</span>
+          </a>
+          <a class="pager-next" href="./bai2.html">
+            <span class="pager-dir">Bài tiếp theo →</span>
+            <span class="pager-title">Bài 2: Tìm kiếm &amp; đánh giá thông tin</span>
+          </a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Đỗ Linh Đan (MSSV: 26002342)</strong><br>Lớp 71 Khoa học và Công nghệ thực phẩm, VNU1001_QHT4_Nhóm 39</div>
+      <div class="footer-links">
+        <a href="./index.html">Giới thiệu</a>
+        <a href="./du-an.html">Dự án</a>
+        <a href="./tong-ket.html">Tổng kết</a>
+        <a href="./Portfolio.pdf" target="_blank" rel="noopener">Portfolio.pdf</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>

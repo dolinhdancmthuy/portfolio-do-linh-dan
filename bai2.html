@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 2: Tìm kiếm &amp; đánh giá thông tin học thuật | Portfolio Đỗ Linh Đan</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F5C54'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23FFFFFF'%3EL%C4%90%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">LD</span>
+        <span>Đỗ Linh Đan<span class="brand-sub">71 Khoa học &amp; CNTP</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">☰ Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Điều hướng chính">
+        <a class="nav-link" href="./index.html">Giới thiệu</a>
+        <a class="nav-link" href="./du-an.html">Dự án</a>
+        <div class="nav-lessons" aria-label="Các bài thực hành">
+          <a class="nav-link" href="./bai1.html">Bài 1</a>
+          <a class="nav-link" href="./bai2.html">Bài 2</a>
+          <a class="nav-link" href="./bai3.html">Bài 3</a>
+          <a class="nav-link" href="./bai4.html">Bài 4</a>
+          <a class="nav-link" href="./bai5.html">Bài 5</a>
+          <a class="nav-link" href="./bai6.html">Bài 6</a>
+        </div>
+        <a class="nav-link" href="./tong-ket.html">Tổng kết</a>
+        <a class="nav-link nav-pdf" href="./Portfolio.pdf" target="_blank" rel="noopener">PDF ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Đường dẫn">
+          <a href="./index.html">Giới thiệu</a> <span>/</span> <a href="./du-an.html">Dự án</a> <span>/</span> <span>Bài 2</span>
+        </nav>
+        <h1>Bài 2 – Khai thác dữ liệu và thông tin: Tìm kiếm &amp; đánh giá thông tin học thuật</h1>
+        <p class="subtitle">Bài tập 2, mục 2.4: Chủ đề màng phủ ăn được từ chitosan trong kéo dài thời gian bảo quản trái cây tươi, áp dụng 6 toán tử nâng cao và đối chiếu với tìm kiếm tài liệu bằng AI.</p>
+        <div class="banner-meta">
+          <span>10 tài liệu Chitosan có DOI/URL</span>
+          <span>Chấm điểm 4 tiêu chí (thang 12)</span>
+          <span>6 toán tử &amp; 4 ảnh kết quả thực tế</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container article-layout">
+      <aside class="toc" aria-label="Mục lục bài 2">
+        <p class="toc-title">Nội dung</p>
+        <ul>
+          <li><a href="#muc-tieu">1. Mục tiêu</a></li>
+          <li><a href="#qua-trinh">2. Quá trình thực hiện</a></li>
+          <li><a href="#san-pham">3. Sản phẩm &amp; Minh chứng</a></li>
+          <li><a href="#phan-tich">4. Phân tích chuyên sâu</a></li>
+          <li><a href="#bai-hoc">5. Bài học rút ra</a></li>
+        </ul>
+      </aside>
+
+      <article class="article-body">
+        <section class="content-section" id="muc-tieu">
+          <h2>1. Mục tiêu</h2>
+          <ul>
+            <li>Trả lời câu hỏi nghiên cứu: <em>màng chitosan kéo dài thời gian bảo quản trái cây tươi được đến mức nào, ở nồng độ nào và còn những hạn chế gì?</em></li>
+            <li>Thu thập đủ 4 nhóm nguồn học thuật (cơ sở dữ liệu và kho lưu trữ, tạp chí chuyên ngành, sách chuyên khảo, nguồn mở của cơ quan quản lý) và chấm điểm độ tin cậy rõ ràng trên thang 12 điểm.</li>
+            <li>Sử dụng linh hoạt <strong>6 toán tử tìm kiếm nâng cao</strong> để lọc bớt kết quả nhiễu, đồng thời so sánh cách tìm truyền thống với công cụ AI hỗ trợ nghiên cứu (Elicit, Consensus).</li>
+          </ul>
+        </section>
+
+        <section class="content-section" id="qua-trinh">
+          <h2>2. Quá trình thực hiện</h2>
+          <p>Trái cây sau thu hoạch hư hỏng nhanh do hô hấp, mất nước và nấm mốc. Thuốc diệt nấm hóa học dễ để lại dư lượng và gây kháng thuốc (Nguyễn Thị Thanh Bình et al., 2024), nên màng phủ ăn được từ chitosan (thu từ vỏ giáp xác hoặc thành tế bào nấm) đang được nghiên cứu như một hướng thay thế (Hazarika et al., 2023).</p>
+          <ul>
+            <li><strong>Phạm vi tìm kiếm:</strong> Trái cây tươi, ưu tiên tài liệu giai đoạn 2013–2025, kết hợp cả tiếng Anh (cơ chế và quy định an toàn) và tiếng Việt (số liệu trên nhãn, hồng xiêm, thanh long đăng ở các tạp chí trong nước).</li>
+            <li><strong>Từ khóa gốc:</strong> <code>chitosan edible coating fruit shelf life</code>, <code>màng chitosan bảo quản trái cây</code>, <code>chitosan nano bạc</code>, <code>GRAS chitosan</code>.</li>
+            <li><strong>Cách kiểm chứng:</strong> Em đối chiếu thông tin tác giả, năm, số trang và DOI trên trang gốc của tạp chí, kho J-STAGE và tệp PDF của FDA trước khi chấm 4 tiêu chí (Tác giả, Cơ quan xuất bản, Phương pháp nghiên cứu, Trích dẫn và tính cập nhật; mỗi tiêu chí 0–3 điểm).</li>
+          </ul>
+
+          <h3>Bộ 6 câu lệnh vận dụng 6 toán tử nâng cao</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width:10%;">Mã</th>
+                  <th style="width:46%;">Chuỗi truy vấn</th>
+                  <th style="width:19%;">Toán tử dùng</th>
+                  <th style="width:25%;">Mục đích lọc</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Q1</strong></td>
+                  <td><code>"chitosan" "edible coating" "shelf life" filetype:pdf</code></td>
+                  <td><code>"..."</code>, <code>filetype:</code></td>
+                  <td>Tìm bài báo và báo cáo toàn văn dạng PDF đúng cụm từ.</td>
+                </tr>
+                <tr>
+                  <td><strong>Q2</strong></td>
+                  <td><code>site:fda.gov "GRAS" "chitosan"</code></td>
+                  <td><code>site:</code>, <code>"..."</code></td>
+                  <td>Tìm thẳng hồ sơ an toàn GRAS (GRN 000997) trên trang FDA.</td>
+                </tr>
+                <tr>
+                  <td><strong>Q3</strong></td>
+                  <td><code>intitle:chitosan (longan OR sapodilla OR "dragon fruit") -fish</code></td>
+                  <td><code>intitle:</code>, <code>OR</code>, <code>-</code></td>
+                  <td>Ưu tiên bài có chữ chitosan trên tiêu đề, mở rộng 3 loại quả, bỏ bài thủy sản.</td>
+                </tr>
+                <tr>
+                  <td><strong>Q4</strong></td>
+                  <td><code>"chitosan" ("nano bạc" OR "silver nanoparticles") (site:vjol.info.vn OR site:huit.edu.vn)</code></td>
+                  <td><code>"..."</code>, <code>OR</code>, <code>site:</code></td>
+                  <td>Khoanh vùng tạp chí khoa học Việt Nam về thanh long, hồng xiêm.</td>
+                </tr>
+                <tr>
+                  <td><strong>Q5</strong></td>
+                  <td><code>intitle:"edible coatings" "fresh produce" review filetype:pdf -meat -seafood</code></td>
+                  <td><code>intitle:</code>, <code>"..."</code>, <code>filetype:</code>, <code>-</code></td>
+                  <td>Tìm bài tổng quan PDF cho rau quả tươi, loại bỏ bài về thịt và hải sản.</td>
+                </tr>
+                <tr>
+                  <td><strong>Q6</strong></td>
+                  <td><code>site:jstage.jst.go.jp "chitosan" "fresh fruits" "shelf life"</code></td>
+                  <td><code>site:</code>, <code>"..."</code></td>
+                  <td>Tìm trực tiếp trên kho truy cập mở J-STAGE (Shiekh et al., 2013).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Ảnh chụp màn hình kết quả tìm kiếm thực tế</h3>
+          <p style="font-size:0.9rem; color:var(--text-muted);">Em thực hiện tìm kiếm trực tiếp trên <strong>Brave Search</strong> và <strong>DuckDuckGo</strong> vì hai công cụ này hỗ trợ đầy đủ 6 toán tử nâng cao và hiển thị kết quả rõ ràng. Bấm vào từng ảnh để phóng to xem chi tiết.</p>
+          <div class="gallery">
+            <figure class="evidence">
+              <div class="img-frame">
+                <img src="./minh_chung/bai2/01_query_filetype_pdf.png" alt="Kết quả Brave Search cho câu lệnh Q1 filetype:pdf">
+              </div>
+              <figcaption><strong>Q1 (Brave Search):</strong> <code>"chitosan" "edible coating" "shelf life" filetype:pdf</code>. Trả về các tệp PDF học thuật từ Semantic Scholar, CORE/ScienceDirect và Jocpr.</figcaption>
+            </figure>
+
+            <figure class="evidence">
+              <div class="img-frame">
+                <img src="./minh_chung/bai2/02_query_site_fda.png" alt="Kết quả Brave Search cho câu lệnh Q2 site:fda.gov GRAS chitosan">
+              </div>
+              <figcaption><strong>Q2 (Brave Search):</strong> <code>site:fda.gov "GRAS" "chitosan"</code>. Chỉ hiển thị kết quả trên <code>fda.gov</code>, tìm đúng hồ sơ <strong>GRN 997</strong> (<em>Agaricus bisporus</em>, 28/02/2022) và liên kết PDF <code>fda.gov/media/158880/download</code>.</figcaption>
+            </figure>
+
+            <figure class="evidence">
+              <div class="img-frame">
+                <img src="./minh_chung/bai2/03_query_intitle_or_exclude.png" alt="Kết quả DuckDuckGo cho câu lệnh Q3 intitle OR loại trừ -fish">
+              </div>
+              <figcaption><strong>Q3 (DuckDuckGo):</strong> <code>intitle:chitosan (longan OR sapodilla OR "dragon fruit") -fish</code>. Trả về 4 bài nghiên cứu sát chủ đề thanh long và màng chitosan trên ResearchGate, ScienceDirect và MDPI, không lẫn bài thủy sản.</figcaption>
+            </figure>
+
+            <figure class="evidence">
+              <div class="img-frame">
+                <img src="./minh_chung/bai2/04_query_jstage_or_vn.png" alt="Kết quả DuckDuckGo cho câu lệnh Q6 site:jstage.jst.go.jp">
+              </div>
+              <figcaption><strong>Q6 (DuckDuckGo):</strong> <code>site:jstage.jst.go.jp "chitosan" "fresh fruits" "shelf life"</code>. Tìm đúng bài tổng quan <em>Chitosan as a Novel Edible Coating for Fresh Fruits</em> (<code>19/2/19_139</code>) kèm bản PDF trên J-STAGE (Shiekh et al., 2013).</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="content-section" id="san-pham">
+          <h2>3. Sản phẩm &amp; Minh chứng</h2>
+
+          <h3>3.1. Số liệu thực nghiệm nổi bật trên trái cây Việt Nam</h3>
+          <div class="grid-3">
+            <div class="note-item primary">
+              <h4>Nhãn tươi (Bình et al., 2024)</h4>
+              <p>Mẫu đối chứng hư <strong>28%</strong> (ngày 6), hư hết ở ngày 9. Phủ chitosan 1,5% giảm còn <strong>20%</strong> (ngày 9) và <strong>46%</strong> (ngày 12), ngày 15 mới hư hết. Alginate 1% cho kết quả tốt hơn (36% ở ngày 12).</p>
+            </div>
+            <div class="note-item accent">
+              <h4>Hồng xiêm (Thủy &amp; Ánh, 2025)</h4>
+              <p>Sau 16 ngày: đối chứng thối <strong>83,24%</strong>, chitosan 1,5% còn <strong>28,04%</strong>; tăng lên 2,5%–3% lại tăng thối (36,06%–43,04%). Bổ sung nano bạc 4 ppm kéo dài lên <strong>20 ngày</strong> (thối 20,01%).</p>
+            </div>
+            <div class="note-item primary">
+              <h4>Thanh long đỏ (Vân et al., 2017)</h4>
+              <p>Hỗn hợp chitosan 1% kết hợp nano bạc 7,5 mM (tỷ lệ 3:1) giúp giữ quả được <strong>19 ngày</strong> ở nhiệt độ thường và <strong>30 ngày</strong> khi bảo quản lạnh khoảng 6 °C.</p>
+            </div>
+          </div>
+
+          <h3>3.2. Bảng chấm điểm độ tin cậy 10 nguồn (thang 12 điểm)</h3>
+          <p class="table-hint">← Vuốt ngang để xem đầy đủ các cột trên màn hình nhỏ →</p>
+          <div class="table-wrap">
+            <table class="score-table">
+              <thead>
+                <tr>
+                  <th>Hạng</th>
+                  <th>Tài liệu</th>
+                  <th>Loại nguồn</th>
+                  <th>Tác giả</th>
+                  <th>NXB</th>
+                  <th>PP</th>
+                  <th>Trích dẫn</th>
+                  <th>Tổng /12</th>
+                  <th>Nhận xét</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Romanazzi et al. (2017)</td>
+                  <td>CSDL học thuật</td>
+                  <td>3</td><td>3</td><td>2</td><td>3</td>
+                  <td><strong>11 – Cao</strong></td>
+                  <td>Bài tổng quan, 340 trích dẫn Scopus và 282 WoS theo kho lưu trữ ĐH Politecnica delle Marche; đã 9 năm.</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>Shiekh et al. (2013)</td>
+                  <td>CSDL học thuật</td>
+                  <td>3</td><td>3</td><td>2</td><td>2</td>
+                  <td><strong>10 – Cao</strong></td>
+                  <td>Tổng quan 120 tài liệu, truy cập mở, 109 bài trích dẫn trên J-STAGE; đã 13 năm.</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>FDA (2022)</td>
+                  <td>Nguồn mở internet</td>
+                  <td>3</td><td>3</td><td>2</td><td>2</td>
+                  <td><strong>10 – Cao</strong></td>
+                  <td>Cơ quan quản lý thực phẩm Hoa Kỳ; nói về chitosan từ nấm mỡ làm chất kháng khuẩn nên liên quan gián tiếp.</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td>Nguyễn Thị Thanh Bình et al. (2024)</td>
+                  <td>Tạp chí chuyên ngành</td>
+                  <td>2</td><td>2</td><td>3</td><td>2</td>
+                  <td><strong>9 – Khá</strong></td>
+                  <td>Lặp thí nghiệm 5 lần, kiểm định Duncan; chỉ theo dõi tỷ lệ hư hỏng ở nhiệt độ phòng.</td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td>Karthik et al. (2022)</td>
+                  <td>Tạp chí chuyên ngành</td>
+                  <td>2</td><td>3</td><td>2</td><td>2</td>
+                  <td><strong>9 – Khá</strong></td>
+                  <td>Tổng quan nano chitosan, đăng ở <em>Polymer Bulletin</em>; em chưa kiểm tra thêm số trích dẫn và đơn vị tác giả.</td>
+                </tr>
+                <tr>
+                  <td>6</td>
+                  <td>Baldwin et al. (2012)</td>
+                  <td>Sách chuyên khảo</td>
+                  <td>3</td><td>3</td><td>2</td><td>1</td>
+                  <td><strong>9 – Khá</strong></td>
+                  <td>Tái bản lần 2 (CRC Press), do các nhà nghiên cứu của USDA biên tập; đã 14 năm.</td>
+                </tr>
+                <tr>
+                  <td>7</td>
+                  <td>Võ Hoàng Ngân et al. (2021)</td>
+                  <td>Tạp chí chuyên ngành</td>
+                  <td>2</td><td>3</td><td>2</td><td>2</td>
+                  <td><strong>9 – Khá</strong></td>
+                  <td>Đối tượng là chả cá lóc chiên (8 tuần lạnh, 12 tuần đông); chỉ dùng tham khảo về nồng độ.</td>
+                </tr>
+                <tr>
+                  <td>8</td>
+                  <td>Cao Xuân Thủy &amp; Lê Thị Hồng Ánh (2025)</td>
+                  <td>Tạp chí chuyên ngành</td>
+                  <td>2</td><td>2</td><td>2</td><td>2</td>
+                  <td><strong>8 – Khá</strong></td>
+                  <td>Có xử lý SPSS nhưng nhãn “đối chứng” chưa nhất quán và có 1 tài liệu tham khảo lạc chủ đề (độc tính gan chuột).</td>
+                </tr>
+                <tr>
+                  <td>9</td>
+                  <td>Phạm Thị Hà Vân et al. (2017)</td>
+                  <td>Tạp chí chuyên ngành</td>
+                  <td>2</td><td>2</td><td>2</td><td>1</td>
+                  <td><strong>7 – Khá</strong></td>
+                  <td>Dựa trên phần tóm tắt và phương pháp; số liệu chi tiết chưa đối chiếu hết; đã 9 năm.</td>
+                </tr>
+                <tr>
+                  <td>10</td>
+                  <td>Hazarika et al. (2023)</td>
+                  <td>Tạp chí chuyên ngành</td>
+                  <td>2</td><td>2</td><td>1</td><td>1</td>
+                  <td><strong>6 – TB</strong></td>
+                  <td>Bài tổng quan ngắn 4 trang, không nêu cách chọn tài liệu; trích dẫn đều từ 2016 trở về trước; 0 trích dẫn trên trang tạp chí.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>3.3. Danh mục 10 tài liệu tham khảo</h3>
+          <ol style="font-size:0.88rem;">
+            <li>Baldwin, E.A., Hagenmaier, R. và Bai, J. (biên tập) (2012). <em>Edible coatings and films to improve food quality</em> (2nd ed.). Boca Raton: CRC Press. DOI: <a href="https://doi.org/10.1201/b11082" target="_blank" rel="noopener">10.1201/b11082</a></li>
+            <li>Cao Xuân Thủy và Lê Thị Hồng Ánh (2025). ‘Ảnh hưởng của nhiệt độ thấp và màng chitosan kết hợp với nano bạc tới tỷ lệ thối hỏng của trái hồng xiêm (<em>Manilkara zapota</em>) trong quá trình bảo quản’, <em>Tạp chí Khoa học Đại học Công Thương</em>, 25(1), tr. 62–70. DOI: <a href="https://doi.org/10.62985/j.huit_ojs.vol25.no1.153" target="_blank" rel="noopener">10.62985/j.huit_ojs.vol25.no1.153</a></li>
+            <li>Food and Drug Administration (FDA) (2022). <em>Thư phản hồi đối với GRAS Notice No. GRN 000997 (chitosan từ nấm mỡ Agaricus bisporus)</em>. URL: <a href="https://fda.gov/media/158880/download" target="_blank" rel="noopener">https://fda.gov/media/158880/download</a> (Truy cập: 25/10/2026)</li>
+            <li>Hazarika, T.K., Lalhriatpuia, C., Ngurthankhumi, R., Lalruatsangi, E. và Lalhmachhuani, H. (2023). ‘Edible coatings in extending the shelf life of fruits: a review’, <em>Indian Journal of Agricultural Research</em>, 57(5), tr. 555–558. DOI: <a href="https://doi.org/10.18805/IJARe.A-5725" target="_blank" rel="noopener">10.18805/IJARe.A-5725</a></li>
+            <li>Karthik, C., Caroline, D.G. và Pandi Prabha, S. (2022). ‘Nanochitosan augmented with essential oils and extracts as an edible antimicrobial coating for the shelf life extension of fresh produce: a review’, <em>Polymer Bulletin</em>, 79, tr. 8009–8032. URL: <a href="https://www.phtnet.org/research/download/pdf/re1353.pdf" target="_blank" rel="noopener">https://www.phtnet.org/research/download/pdf/re1353.pdf</a></li>
+            <li>Nguyễn Thị Thanh Bình, Phương Thảo Vy, Trương Mỹ Hảo, Lê Gia Hân và Liêu Mỹ Đông (2024). ‘Ảnh hưởng của màng bao ăn được tới tỷ lệ hư hỏng quả nhãn (<em>Dimocarpus longan</em> Lour.) theo thời gian bảo quản’, <em>Tạp chí Khoa học Đại học Công Thương</em>, 24(3), tr. 63–69. DOI: <a href="https://doi.org/10.62985/j.huit_ojs.vol24.no3.88" target="_blank" rel="noopener">10.62985/j.huit_ojs.vol24.no3.88</a></li>
+            <li>Phạm Thị Hà Vân, Nguyễn Thị Thúy Liễu, Lê Sĩ Ngọc và Nguyễn Hoàng Thảo Ly (2017). ‘Nghiên cứu ứng dụng màng chitosan-nano bạc trong bảo quản nhằm nâng cao chất lượng thanh long sau thu hoạch’, <em>Tạp chí Khoa học Trường ĐH Sư phạm TP.HCM</em>, 14(3), tr. 47–56. URL: <a href="https://vjol.info.vn/sphcm/article/view/28193" target="_blank" rel="noopener">https://vjol.info.vn/sphcm/article/view/28193</a></li>
+            <li>Romanazzi, G., Feliziani, E., Bautista Baños, S. và Sivakumar, D. (2017). ‘Shelf life extension of fresh fruit and vegetables by chitosan treatment’, <em>Critical Reviews in Food Science and Nutrition</em>, 57, tr. 579–601. DOI: <a href="https://doi.org/10.1080/10408398.2014.900474" target="_blank" rel="noopener">10.1080/10408398.2014.900474</a></li>
+            <li>Shiekh, R.A., Malik, M.A., Al-Thabaiti, S.A. và Shiekh, M.A. (2013). ‘Chitosan as a novel edible coating for fresh fruits’, <em>Food Science and Technology Research</em>, 19(2), tr. 139–155. DOI: <a href="https://doi.org/10.3136/fstr.19.139" target="_blank" rel="noopener">10.3136/fstr.19.139</a></li>
+            <li>Võ Hoàng Ngân, Nguyễn Văn Mười và Trần Thanh Trúc (2021). ‘Sử dụng màng chitosan trong bảo quản chả cá lóc chiên ở nhiệt độ thấp’, <em>Tạp chí Khoa học Đại học Cần Thơ</em>, 57(4). DOI: <a href="https://doi.org/10.22144/ctu.jvn.2021.123" target="_blank" rel="noopener">10.22144/ctu.jvn.2021.123</a></li>
+          </ol>
+
+          <h3>3.4. Phần mở rộng: Tìm kiếm tài liệu bằng công cụ AI (Elicit, Consensus)</h3>
+          <p style="font-size:0.9rem; color:var(--text-muted);">Em dùng thêm một bài tập khác về vật liệu <em>Graphene cải thiện cực dương Silicon trong pin lithium-ion</em> để thử so sánh việc tìm tài liệu bằng AI so với tìm bằng toán tử truyền thống.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>STT</th>
+                  <th>Nghiên cứu</th>
+                  <th>Phương pháp chế tạo</th>
+                  <th>Kết quả chính</th>
+                  <th>DOI</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>Maroni và cs. (2014)</td><td>Phân tán và xử lý nhiệt composite graphene/Si</td><td>~1.000 mAh/g; giữ 80% sau 100 chu kỳ</td><td><a href="https://doi.org/10.1016/j.jpowsour.2014.07.064" target="_blank" rel="noopener">10.1016/j.jpowsour.2014.07.064</a></td></tr>
+                <tr><td>2</td><td>Tang và cs. (2015)</td><td>Tự lắp ráp màng Si/rGO xốp</td><td>1.261 mAh/g tại 50 mA/g sau 70 chu kỳ</td><td><a href="https://doi.org/10.1016/j.electacta.2015.01.009" target="_blank" rel="noopener">10.1016/j.electacta.2015.01.009</a></td></tr>
+                <tr><td>3</td><td>Assresahegn và cs. (2018)</td><td>Biến tính Si bằng PAA và graphene</td><td>1.200 mAh/g sau 586 chu kỳ tại 3,4 A/g</td><td><a href="https://doi.org/10.1016/j.jpowsour.2018.03.067" target="_blank" rel="noopener">10.1016/j.jpowsour.2018.03.067</a></td></tr>
+                <tr><td>4</td><td>Fu và cs. (2021)</td><td>Bao bọc SiO bằng graphene/C, sấy phun và xử lý nhiệt</td><td>1.244 mAh/g (0,05C); giữ 86,2% sau 500 chu kỳ</td><td><a href="https://doi.org/10.1016/j.ensm.2020.11.027" target="_blank" rel="noopener">10.1016/j.ensm.2020.11.027</a></td></tr>
+                <tr><td>5</td><td>Composite Si–C–graphene (2024)</td><td>Sấy phun, phủ carbon, xử lý nhiệt chân không</td><td>860,4 mAh/g; ICE 90,9%; giữ 74,5% sau 200 chu kỳ</td><td><em>Đang đối chiếu bổ sung thông tin tác giả và DOI từ bài gốc</em></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="content-section" id="phan-tich">
+          <h2>4. Phân tích chuyên sâu: Chiến lược lọc nhiễu &amp; đối chiếu AI</h2>
+          <h3>4.1. Độ nhiễu trước và sau khi kết hợp toán tử</h3>
+          <div class="grid-2">
+            <div class="callout callout-warn" style="margin:0;">
+              <strong>Khi chỉ gõ từ khóa rời rạc:</strong>
+              <p style="font-size:0.88rem; margin-top:0.3rem;">Gõ <code>chitosan fruit preservation</code> thường lẫn trang bán thực phẩm chức năng, blog không rõ tác giả, bài thủy sản hoặc bài chỉ nhắc qua tên chitosan ở cuối trang.</p>
+            </div>
+            <div class="callout" style="margin:0;">
+              <strong>Khi kết hợp 4 đến 6 toán tử:</strong>
+              <p style="font-size:0.88rem; margin-top:0.3rem;">Toán tử <code>intitle:</code> đưa từ khóa chính lên tiêu đề, <code>site:</code> khoanh đúng nguồn FDA hay J-STAGE, <code>filetype:pdf</code> lọc ra bản toàn văn và dấu trừ <code>-fish</code> loại nhanh các bài lạc chủ đề.</p>
+            </div>
+          </div>
+
+          <h3>4.2. So sánh tìm kiếm bằng toán tử và tìm kiếm bằng AI</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Tiêu chí</th>
+                  <th>Tìm kiếm truyền thống bằng toán tử</th>
+                  <th>Tìm kiếm bằng AI (Elicit, Consensus)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Điểm mạnh</strong></td>
+                  <td>Kiểm soát rõ nguồn (<code>site:</code>, <code>filetype:</code>), mở thẳng trang gốc của nhà xuất bản và cơ quan quản lý như FDA.</td>
+                  <td>Hiểu câu hỏi tự nhiên, tổng hợp nhanh bảng phương pháp và kết quả của nhiều bài báo cùng lúc.</td>
+                </tr>
+                <tr>
+                  <td><strong>Điểm yếu</strong></td>
+                  <td>Tốn thời gian đọc lướt từng bài và tự lập bảng so sánh số liệu.</td>
+                  <td>Đôi khi thiếu thông tin thư mục hoặc gộp nhầm ngữ cảnh, như mục #5 năm 2024 chưa đủ tác giả và DOI.</td>
+                </tr>
+                <tr>
+                  <td><strong>Cách dùng hiệu quả</strong></td>
+                  <td colspan="2">Dùng AI ở bước đầu để tìm nhanh từ khóa và các bài chính, sau đó quay lại dùng toán tử và DOI để mở đúng bài báo gốc kiểm chứng.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="content-section" id="bai-hoc">
+          <h2>5. Bài học rút ra</h2>
+          <ul>
+            <li>Tài liệu mới hơn chưa chắc đáng tin hơn: bài tổng quan năm 2023 của Hazarika et al. chỉ đạt 6/12 vì ngắn và thiếu quy trình chọn bài, trong khi Romanazzi et al. (2017) đạt 11/12.</li>
+            <li>Đọc kỹ cả phần phương pháp lẫn danh mục tham khảo giúp phát hiện các lỗi biên tập nhỏ (như nhãn “đối chứng” chưa đều hoặc 1 nguồn lạc đề ở bài năm 2025) để không vội kết luận quá mức.</li>
+            <li>Dù Elicit hay Consensus gợi ý rất nhanh, em vẫn phải tự kiểm tra lại DOI và bài báo gốc trước khi đưa số liệu vào bài viết của mình.</li>
+          </ul>
+        </section>
+
+        <nav class="pager" aria-label="Điều hướng bài học">
+          <a href="./bai1.html">
+            <span class="pager-dir">← Bài trước</span>
+            <span class="pager-title">Bài 1: Quản lý tệp và thư mục</span>
+          </a>
+          <a class="pager-next" href="./bai3.html">
+            <span class="pager-dir">Bài tiếp theo →</span>
+            <span class="pager-title">Bài 3: Viết Prompt hiệu quả</span>
+          </a>
+        </nav>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Đỗ Linh Đan (MSSV: 26002342)</strong><br>Lớp 71 Khoa học và Công nghệ thực phẩm, VNU1001_QHT4_Nhóm 39</div>
+      <div class="footer-links">
+        <a href="./index.html">Giới thiệu</a>
+        <a href="./du-an.html">Dự án</a>
+        <a href="./tong-ket.html">Tổng kết</a>
+        <a href="./Portfolio.pdf" target="_blank" rel="noopener">Portfolio.pdf</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
